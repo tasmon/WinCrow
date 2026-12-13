@@ -203,3 +203,7 @@ MIT - see [LICENSE](LICENSE).
 ## Developer
 
 **Tasmon Islam** - [tasmon@outlook.com](mailto:tasmon@outlook.com)
+
+## Support the project
+
+Enjoying WinCrow? Your donation helps support ongoing development and maintenance. [Make a donation](https://www.linkcore.xyz/make-a-donation).
